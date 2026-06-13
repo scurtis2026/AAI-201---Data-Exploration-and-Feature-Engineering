@@ -1,0 +1,5 @@
+1. As far as what was challenging for me, in regards to feature engineering, it was the internal decision making on what kinds of features should be included that aren't pointless or extraneous. Having redundant data can just be confusing when trying to present a clear story in a visualization, so you need to have some forethought on what features are appropriate and what features can be done without.
+
+2. The choices I did decide on made the accuracy of the model more spot-on and easier to spot patterns in the data I chose to utilize. This was able to happen because the predictive performance was improved as part of the process and by choosing to not include an overabundance of features to muddy the waters in the way of complexity.
+
+3. Next time, I'd want to have more opportunities to look at other features to explore and more chances to make connections in the relationships between data patterns. This is because some features might have worked better for what I was wanting to accomplish, maybe could've done it more efficiently, or made the importance of such things become clearer to me.
